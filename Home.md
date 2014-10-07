@@ -21,6 +21,7 @@ Potentail User Pitfalls:
 
 
 Additional features being considered:
+- PWM support
 - Debouncing feature for mechanical switches
 - Maximum switching frequency enforcement (to prevent wearing out mechanical relays or other components due to bugs during development)
 - Thread priority adjustment via native_handle()

@@ -12,7 +12,7 @@ Dependencies:
 - boost ( >= 1.30, >= 1.53 for lockfree)
 
 
-Potentail User Pitfalls:
+Potential User Pitfalls:
 
 - The RAII style is enforced by the exported or unexported state of the GPIO. If a program is abnormally terminated (such that the destructor of each GPIO is not called), then subsequent attempts to use the same GPIO will fail, because the GPIO is already exported in the sysfs which is assumed to signify that another GPIO object already owns the sysfs GPIO. Care should be taken to terminate your program appropriately, and ensure the unexported state of any GPIOs you plan to use in a program via a run script.
 
@@ -25,7 +25,7 @@ Additional features being considered:
 - Debouncing feature for mechanical switches
 - Maximum switching frequency enforcement (to prevent wearing out mechanical relays or other components due to bugs during development)
 - Thread priority adjustment via native_handle()
-- Polling all file descriptors at once in a higher level object/class instead of in each GPIO object
+- Polling all file descriptors at once in a higher level object/class instead of in each GPIO object (think boost::asio::io_service)
 
 
 ***

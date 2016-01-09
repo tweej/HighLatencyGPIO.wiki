@@ -30,6 +30,15 @@ Additional features being considered:
 
 ***
 
+I compared the performance of this library to [Pi4J](http://pi4j.com/) by creating an identical test driver. Latencies of ~2000 microseconds result from the use of that library with a Raspberry Pi 2 Model B, which is a **factor of 6.6 greater latency**.
+
+Environment:
+- Ubuntu MATE 15.10.1, linux 4.1.15
+- OpenJDK 8 (Pi4J)
+- GCC 5.2.1 (HighLatencyGPIO)
+
+***
+
 Special thanks go out to Derek Molloy for his incredibly helpful tutorial videos on the BBB.
 
 https://www.youtube.com/user/DerekMolloyDCU
